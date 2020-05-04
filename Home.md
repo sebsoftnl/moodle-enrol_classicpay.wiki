@@ -50,12 +50,12 @@ The payment method will not show as enabled until the required information has b
 Certain payment methods may not be immediately available upon request due to onboarding procedures.
 
 ## Transaction costs
-A detailed page is available [here](Costs.md)
+A detailed page is available [here](Costs)
 
 ## Coupons / Discount codes
-See [Coupons](Coupons.md)
+See [Coupons](Coupons)
 
 ## Payment flow ##
 If you're interested in knowing how exactly the flow of payments will go (eg. where does the money go?).
 
-Please see [Payment flow](PaymentFlow.md).
+Please see [Payment flow](PaymentFlow).
