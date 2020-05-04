@@ -7,7 +7,7 @@ and the discount percentage) can be created for (currently) two levels:
 - site wide ("any accessible course")
 - course based (one specific course)
 
-![Managing coupons](https://bitbucket.org/sebsoft/moodle-enrol_classicpay/wiki/images/coupons.png "Coupon manager")
+![Managing coupons](https://user-images.githubusercontent.com/6470150/80950228-c2078c80-8df5-11ea-8902-12ec7b916f17.png "Coupon manager")
 
 In the image above you can see the coupon manager overview (site wide).
 
