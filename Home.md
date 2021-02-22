@@ -59,3 +59,7 @@ See [Coupons](Coupons)
 If you're interested in knowing how exactly the flow of payments will go (eg. where does the money go?).
 
 Please see [Payment flow](PaymentFlow).
+
+## Invoice template ##
+If you want to create your own invoice, please take a look at the file here: [Template ClassicPay](https://user-images.githubusercontent.com/6470150/108701170-e741c480-7507-11eb-82de-73a4ebf55f28.png)
+Do note; if you need this deployed, you need to contact us. Depending on the method of delivery and the actions Sebsoft has to do, this may cost a fee.
